@@ -4,21 +4,33 @@
 
 **Software Engineer**
 
-[LinkedIn](https://linkedin.com/in/henriqueonofrioo) · [Email](mailto:rikedevonofrio@gmail.com) · [Português](#português)
+![Go](https://img.shields.io/badge/Go-12647A?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-30669A?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-126044?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-345477?style=flat-square&logo=postgresql&logoColor=white)
+
+![Docker](https://img.shields.io/badge/Docker-1767B0?style=flat-square&logo=docker&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-924900?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-292E36?style=flat-square&logo=linux&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-313B49?style=flat-square&logo=ollama&logoColor=white) ![Git](https://img.shields.io/badge/Git-B33B27?style=flat-square&logo=git&logoColor=white)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/henriqueonofrioo) [![Email](https://img.shields.io/badge/Email-AB3434?style=flat-square&logo=gmail&logoColor=white)](mailto:rikedevonofrio@gmail.com)
+
+[Português](#português)
 
 </div>
 
-I design internal tools, build the services behind them, and run the Linux servers they live on. My favorite engineering challenge is **getting more work done with limited CPU and memory**.
+I build internal tools and custom software products for clients. I work across the full development process, from gathering business and technical requirements to designing interfaces and writing the code behind them.
 
-My background is in data analysis and dashboard design. These days, I also work on everything that happens before a number lands on a chart. I talk to the people who use the system, design the admin interface, write the data pipelines, and plan how the application will run in production.
+I build KPI dashboards, create reports, and add features to existing platforms. I also clean, standardize, and analyze the data behind these tools.
+
+I focus on building lightweight applications that run well on small servers, making efficient use of the available CPU and memory.
+
+---
 
 ## What I build
 
-- **Internal applications** — I brought four systems into a single dashboard so operators could spot devices that stopped reporting, check recent events, and investigate without switching tools.
-- **Data platforms** — I built concurrent ETL pipelines in Go and a Django reporting platform that reads from multiple PostgreSQL databases, with separate permissions for each module.
-- **Integrations** — I automated the process of matching freight invoices to trips. In a separate fleet sync, I switched to a paginated API response that already included the chassis number, saving **one request per vehicle on every run**.
-- **Infrastructure** — I set up Linux servers, plan which services share a host, configure networking, and manage container deployments on local infrastructure and AWS EC2.
-- **AI tools** — I build applications that run models locally with Ollama or call the Gemini and DeepSeek APIs. In one pipeline, the model matches requirements to evidence in a document. Python validates each reference and calculates the score. I also use AI to compare implementations, review code, and design tests.
+- **Internal applications** — I used **Flask** and **JavaScript** to bring **4 systems into one dashboard** where operators can identify offline devices and review recent events.
+- **Data platforms** — I built concurrent ETL pipelines in **Go** and a **Django** reporting platform that reads from multiple **PostgreSQL** databases, with separate permissions for each module.
+- **API integrations** — I automated freight invoice matching with **Python** and **FastAPI**. In a separate fleet integration, retrieving VINs from paginated results saves **15,000 individual API calls per full sync** for a fleet of 15,000 vehicles.
+- **Infrastructure** — I set up **Linux** servers, plan which services share a host, configure networking, and manage **Docker** deployments on local infrastructure and **AWS EC2**.
+- **AI tools** — I build applications that run models locally with **Ollama** or call the **Gemini** and **DeepSeek** APIs. In one pipeline, the model matches requirements to evidence in a document. **Python** validates each reference and calculates the score. I also use AI to compare implementations, review code, and design tests.
+
+---
 
 ## Outside work
 
@@ -26,19 +38,27 @@ My background is in data analysis and dashboard design. These days, I also work 
 
 I'm new to **hardware hacking**. Right now I'm learning to identify flash chips, read pinouts, and understand how firmware is stored and accessed over SPI.
 
+---
+
 ## Português
 
-Desenho ferramentas internas, desenvolvo os serviços por trás delas e administro os servidores Linux onde tudo roda. Gosto especialmente de **extrair mais desempenho de servidores com pouca CPU e memória**.
+Desenvolvo ferramentas internas e produtos de software sob medida para clientes. Cuido de todo o processo, desde o levantamento dos requisitos de negócio e das especificações técnicas até o desenho das interfaces e a implementação de cada funcionalidade.
 
-Já trabalhei com análise de dados e criação de dashboards. Hoje também cuido de tudo que acontece antes de um número aparecer no gráfico. Converso com quem usa o sistema, desenho as telas de administração, desenvolvo os fluxos de dados e planejo como a aplicação vai rodar em produção.
+Crio painéis para acompanhar KPIs, desenvolvo relatórios e adiciono funcionalidades a plataformas existentes. Também faço a limpeza, a padronização e a análise dos dados que alimentam essas ferramentas.
+
+Priorizo aplicações leves que rodem bem em servidores pequenos e aproveitem ao máximo a memória e a capacidade de processamento disponíveis.
+
+---
 
 ### O que já construí
 
-- **Aplicações internas** — Reuni quatro sistemas em um painel para a equipe identificar dispositivos que pararam de transmitir, consultar eventos recentes e investigar o problema na mesma tela.
-- **Plataformas de dados** — Desenvolvi pipelines ETL concorrentes em Go e uma plataforma de relatórios em Django que consulta vários bancos PostgreSQL, com permissões por módulo.
-- **Integrações** — Automatizei a associação de notas fiscais às viagens. Em outra integração, passei a buscar o chassi na própria listagem paginada da API e eliminei **uma requisição por veículo a cada sincronização**.
-- **Infraestrutura** — Configuro servidores Linux, defino quais serviços compartilham cada máquina, cuido da rede e gerencio aplicações em containers em servidores locais e na AWS EC2.
-- **Ferramentas de IA** — Desenvolvo aplicações que executam modelos localmente com Ollama ou usam as APIs do Gemini e do DeepSeek. Em um dos fluxos, o modelo associa cada requisito a um trecho do documento. O código em Python valida as referências e calcula a pontuação. Também uso IA para comparar implementações, revisar código e elaborar testes.
+- **Aplicações internas** — Com **Flask** e **JavaScript**, reuni **4 sistemas em um painel** para identificar dispositivos sem comunicação e consultar eventos recentes.
+- **Plataformas de dados** — Desenvolvi pipelines ETL concorrentes em **Go** e uma plataforma de relatórios em **Django** que consulta vários bancos **PostgreSQL**, com permissões por módulo.
+- **Integrações** — Automatizei a associação de notas fiscais às viagens com **Python** e **FastAPI**. Em outra integração, passei a obter o chassi na listagem paginada da API. Para uma frota de 15 mil veículos, isso elimina **15 mil consultas individuais por sincronização completa**.
+- **Infraestrutura** — Configuro servidores **Linux**, defino quais serviços compartilham cada máquina, cuido da rede e gerencio aplicações com **Docker** em servidores locais e em instâncias **AWS EC2**.
+- **Ferramentas de IA** — Desenvolvo aplicações que executam modelos localmente com **Ollama** ou usam as APIs do **Gemini** e do **DeepSeek**. Em um dos fluxos, o modelo associa cada requisito a um trecho do documento. O código em **Python** valida as referências e calcula a pontuação. Também uso IA para comparar implementações, revisar código e elaborar testes.
+
+---
 
 ### Fora do trabalho
 
@@ -46,9 +66,9 @@ Já trabalhei com análise de dados e criação de dashboards. Hoje também cuid
 
 Estou começando em **hardware hacking**. Por enquanto, estudo como identificar chips de memória flash, interpretar a pinagem e entender como o firmware fica armazenado e pode ser lido via SPI.
 
-## Toolkit · Tecnologias
+---
 
-![Python, Go, JavaScript, Node.js, PostgreSQL](https://skillicons.dev/icons?i=python,go,js,nodejs,postgres&theme=dark)
+## Toolkit · Tecnologias
 
 | Code · Código | Tools · Ferramentas |
 | :--- | :--- |
@@ -61,8 +81,6 @@ Estou começando em **hardware hacking**. Por enquanto, estudo como identificar 
 | Model APIs · APIs de modelos | Gemini, DeepSeek |
 | Structured outputs · Saídas estruturadas | JSON Schema, response validation |
 | NLP · Linguagem natural | Few-shot prompting, text classification, search term extraction |
-
-![Linux, Arch Linux, Docker, AWS, GitHub Actions](https://skillicons.dev/icons?i=linux,arch,docker,aws,githubactions&theme=dark)
 
 | Systems · Sistemas | Tools · Ferramentas |
 | :--- | :--- |
