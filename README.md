@@ -6,13 +6,9 @@
 
 ![Go](https://img.shields.io/badge/Go-12647A?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-30669A?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-315478?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-345477?style=flat-square&logo=postgresql&logoColor=white) ![Django](https://img.shields.io/badge/Django-126044?style=flat-square&logo=django&logoColor=white)
 
-![Docker](https://img.shields.io/badge/Docker-1767B0?style=flat-square&logo=docker&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-924900?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-292E36?style=flat-square&logo=linux&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-313B49?style=flat-square&logo=ollama&logoColor=white) ![Git](https://img.shields.io/badge/Git-B33B27?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1767B0?style=flat-square&logo=docker&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-924900?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-292E36?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-B33B27?style=flat-square&logo=git&logoColor=white)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/henriqueonofrioo) [![Email](https://img.shields.io/badge/Email-AB3434?style=flat-square&logo=gmail&logoColor=white)](mailto:rikedevonofrio@gmail.com)
-
-**AI & Agent Engineering · IA e engenharia de agentes**  
-`Ollama` · `Gemini API` · `DeepSeek API`  
-Exploring · Em estudo — `LangGraph` · `PydanticAI`
 
 [Português](#português)
 
@@ -125,6 +121,7 @@ Estou começando em **hardware hacking**. Por enquanto, estudo como identificar 
 | Data · Dados | PostgreSQL, PostGIS, MySQL, SQLite, psycopg2, pandas, ETL, Looker Studio |
 | Local AI · IA local | Ollama, Qwen2.5, streaming, thread limits, context windows |
 | Model APIs · APIs de modelos | Gemini, DeepSeek |
+| Exploring · Em estudo | LangGraph, PydanticAI |
 | Structured outputs · Saídas estruturadas | JSON Schema, response validation |
 | NLP · Linguagem natural | Few-shot prompting, text classification, search term extraction |
 
