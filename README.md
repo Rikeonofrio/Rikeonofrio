@@ -4,11 +4,15 @@
 
 **Software Engineer**
 
-![Go](https://img.shields.io/badge/Go-12647A?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-30669A?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-126044?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-345477?style=flat-square&logo=postgresql&logoColor=white)
+![Go](https://img.shields.io/badge/Go-12647A?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-30669A?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-315478?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-345477?style=flat-square&logo=postgresql&logoColor=white) ![Django](https://img.shields.io/badge/Django-126044?style=flat-square&logo=django&logoColor=white)
 
 ![Docker](https://img.shields.io/badge/Docker-1767B0?style=flat-square&logo=docker&logoColor=white) ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-924900?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-292E36?style=flat-square&logo=linux&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-313B49?style=flat-square&logo=ollama&logoColor=white) ![Git](https://img.shields.io/badge/Git-B33B27?style=flat-square&logo=git&logoColor=white)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/henriqueonofrioo) [![Email](https://img.shields.io/badge/Email-AB3434?style=flat-square&logo=gmail&logoColor=white)](mailto:rikedevonofrio@gmail.com)
+
+**AI & Agent Engineering · IA e engenharia de agentes**  
+`Ollama` · `Gemini API` · `DeepSeek API`  
+Exploring · Em estudo — `LangGraph` · `PydanticAI`
 
 [Português](#português)
 
@@ -22,13 +26,32 @@ I focus on building lightweight applications that run well on small servers, mak
 
 ---
 
-## What I build
+## What I've built
 
-- **Internal applications** — I used **Flask** and **JavaScript** to bring **4 systems into one dashboard** where operators can identify offline devices and review recent events.
-- **Data platforms** — I built concurrent ETL pipelines in **Go** and a **Django** reporting platform that reads from multiple **PostgreSQL** databases, with separate permissions for each module.
-- **API integrations** — I automated freight invoice matching with **Python** and **FastAPI**. In a separate fleet integration, retrieving VINs from paginated results saves **15,000 individual API calls per full sync** for a fleet of 15,000 vehicles.
-- **Infrastructure** — I set up **Linux** servers, plan which services share a host, configure networking, and manage **Docker** deployments on local infrastructure and **AWS EC2**.
-- **AI tools** — I build applications that run models locally with **Ollama** or call the **Gemini** and **DeepSeek** APIs. In one pipeline, the model matches requirements to evidence in a document. **Python** validates each reference and calculates the score. I also use AI to compare implementations, review code, and design tests.
+### Backend engineering and distributed systems
+
+- Built concurrent services in **Go** and APIs in **Python** with **Django** and **FastAPI**. Implemented session management and per-module permissions across multiple databases.
+- Reworked a fleet sync to read VINs directly from paginated responses. For 15,000 vehicles, that removes **15,000 individual API calls per full sync**.
+
+### Data engineering and analytics
+
+- Built concurrent **Go** pipelines to ingest telemetry into **PostgreSQL** and used **PostGIS** to analyze location data.
+- Cleaned and matched records from different sources, including audit logs and public datasets. Wrote **SQL** queries for operational dashboards and KPI reports.
+
+### AI applications and automation
+
+- Ran local inference with **Ollama** and integrated the **Gemini** and **DeepSeek** APIs. Built a **Python** pipeline that matches document passages to requirements, validates references, and calculates a score.
+- Used **JSON Schema** to constrain model responses and reject incomplete results. I also use AI to review code and design tests.
+
+### Internal tools and observability
+
+- Combined **4 systems in one dashboard** using **Flask** and **JavaScript**. Operators can spot devices that stopped transmitting and check their latest events in the same view.
+- Built admin interfaces with **React** and **TypeScript** and automated freight invoice matching with **FastAPI**.
+
+### Infrastructure, DevOps and security
+
+- Managed **Linux** servers on premises and on **AWS EC2**, deployed services with **Docker Compose**, and configured network tunnels and scheduled jobs.
+- Tested API access controls and built **OSINT** tools to cross-reference public records with geographic data.
 
 ---
 
@@ -52,11 +75,34 @@ Priorizo aplicações leves que rodem bem em servidores pequenos e aproveitem ao
 
 ### O que já construí
 
-- **Aplicações internas** — Com **Flask** e **JavaScript**, reuni **4 sistemas em um painel** para identificar dispositivos sem comunicação e consultar eventos recentes.
-- **Plataformas de dados** — Desenvolvi pipelines ETL concorrentes em **Go** e uma plataforma de relatórios em **Django** que consulta vários bancos **PostgreSQL**, com permissões por módulo.
-- **Integrações** — Automatizei a associação de notas fiscais às viagens com **Python** e **FastAPI**. Em outra integração, passei a obter o chassi na listagem paginada da API. Para uma frota de 15 mil veículos, isso elimina **15 mil consultas individuais por sincronização completa**.
-- **Infraestrutura** — Configuro servidores **Linux**, defino quais serviços compartilham cada máquina, cuido da rede e gerencio aplicações com **Docker** em servidores locais e em instâncias **AWS EC2**.
-- **Ferramentas de IA** — Desenvolvo aplicações que executam modelos localmente com **Ollama** ou usam as APIs do **Gemini** e do **DeepSeek**. Em um dos fluxos, o modelo associa cada requisito a um trecho do documento. O código em **Python** valida as referências e calcula a pontuação. Também uso IA para comparar implementações, revisar código e elaborar testes.
+#### Engenharia de Backend & Sistemas Distribuídos
+
+- **APIs & Microsserviços de Alta Concorrência:** Desenvolvi APIs e serviços em **Go** e **Python (Django/FastAPI)** focados em baixa latência, arquitetura modular e eficiência no consumo de memória/CPU em servidores enxutos.
+- **Sistemas de Permissão & Multi-tenancy:** Implementei controles de acesso granulares (RBAC/ABAC) e controle de sessões em aplicações corporativas integradas a múltiplos bancos de dados.
+- **Otimização de Performance & Redução de Overhead:** Otimizei integrações com APIs de terceiros, reestruturando rotinas de paginação e paginação paralela para eliminar redundâncias (como reduzir requisições pontuais a cada ciclo de sincronização).
+
+#### Engenharia de Dados & Pipelines (ETL)
+
+- **Pipelines Concorrentes de Ingestão:** Criei pipelines de ETL de alta vazão em **Go** para processamento e ingestão de dados em tempo real em bancos **PostgreSQL**.
+- **Sanitização e Cruzamento de Dados Heterogêneos:** Desenvolvi rotinas de limpeza, padronização e cruzamento de grandes volumes de dados (logs de auditoria, geolocalização, registros públicos e sistemas legados).
+- **Relatórios Analíticos & Business Intelligence:** Estruturei queries complexas e visualizações de dados para alimentar dashboards executivos e operacionais.
+
+#### Aplicações de IA & Automação Inteligente
+
+- **Integração de LLMs Locais & Privados:** Desenvolvi aplicações com **Ollama** para execução de modelos de linguagem (LLMs) em infraestrutura própria, garantindo privacidade de dados e custo zero de API.
+- **Engenharia de Prompts & Validação Documental:** Criei pipelines em Python usando APIs da **Gemini** e **DeepSeek** para parsing automatizado, extração de requisitos em contratos/documentos e cálculo de pontuações de conformidade.
+- **Automações de Código & Testes:** Implementei ferramentas de análise sintática e revisão automatizada de código utilizando IA.
+
+#### Painéis Internos, Observabilidade & Ferramentas de Suporte
+
+- **Plataformas de Tela Única (Single Pane of Glass):** Consolidei múltiplos sistemas legados e fragmentados em painéis unificados para equipes de suporte (N1/N2) investigarem incidentes e consultarem telemetria na mesma interface.
+- **Monitoramento & Diagnóstico Operacional:** Criei ferramentas de acompanhamento de status de dispositivos em tempo real, gerando alertas e diagnósticos automatizados de falhas de transmissão.
+
+#### Infraestrutura, DevOps & Segurança
+
+- **Ambientes Conteinerizados & Cloud:** Configurei e gerenciei servidores **Linux** (on-premise e **AWS EC2**) utilizando **Docker** e **Docker Compose** para orquestração simples e resiliente.
+- **Segurança Web & Auditoria de Permissões:** Desenvolvi ferramentas autorais para Pentest, análise de autorização em APIs e projetos de **OSINT** para cruzamento de dados públicos com mapeamento geoespacial.
+- **Hardware & Firmware Analysis (Projetos de Pesquisa):** Leitura e análise de memória flash e firmwares via protocolo **SPI**, explorando segurança em nível de hardware.
 
 ---
 
@@ -72,11 +118,11 @@ Estou começando em **hardware hacking**. Por enquanto, estudo como identificar 
 
 | Code · Código | Tools · Ferramentas |
 | :--- | :--- |
-| Languages · Linguagens | Python, Go, JavaScript, SQL |
+| Languages · Linguagens | Go, Python, SQL, TypeScript, JavaScript |
 | Additional experience · Experiência adicional | Java, Bash |
 | Backend | Django, Flask, FastAPI, Node.js, REST, webhooks, OAuth 2.0, JWT |
-| Interfaces | HTML, CSS, JavaScript, dashboards, admin panels |
-| Data · Dados | PostgreSQL, PostGIS, MySQL, pandas, ETL, Looker Studio |
+| Interfaces | React, TypeScript, Vite |
+| Data · Dados | PostgreSQL, PostGIS, MySQL, SQLite, psycopg2, pandas, ETL, Looker Studio |
 | Local AI · IA local | Ollama, Qwen2.5, streaming, thread limits, context windows |
 | Model APIs · APIs de modelos | Gemini, DeepSeek |
 | Structured outputs · Saídas estruturadas | JSON Schema, response validation |
@@ -84,9 +130,9 @@ Estou começando em **hardware hacking**. Por enquanto, estudo como identificar 
 
 | Systems · Sistemas | Tools · Ferramentas |
 | :--- | :--- |
-| Infrastructure · Infraestrutura | Linux, AWS EC2, Docker, Docker Compose, VPN |
-| Automation · Automação | Git, GitHub Actions, cron, shell scripts |
-| IoT | Telemetry and connectivity · Telemetria e conectividade |
+| Infrastructure · Infraestrutura | Linux, AWS EC2, Docker, Docker Compose, VPN, network tunneling |
+| Automation · Automação | Git, GitHub Actions, cron, shell scripts, Chrome, Chef |
+| IoT | ESP32, Arduino, telemetria e conectividade |
 
 ---
 
